@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Thomas</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+            background-color: #f0f0f0;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>Halo saya thomas suka menjual lele bumbu kuning</h1>
+    <!-- Ganti 'gambar-lele.jpg' dengan URL gambar Anda yang sebenarnya -->
+    <img src="gambar-lele.jpg" alt="Lele Bumbu Kuning">
+    <p>Selamat datang di halaman saya! Saya Thomas, dan saya suka menjual lele dengan bumbu kuning yang lezat.</p>
+</body>
+</html>
